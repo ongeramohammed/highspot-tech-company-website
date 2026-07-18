@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Highspot Company | Web, Apps, Branding & IT Support</title>
+<meta name="description" content="Highspot Company is a Nairobi technology studio offering websites, mobile apps, branding and reliable IT support.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FDFEFE;font-family:'Public Sans',sans-serif;color:#2E3E3D}
+a{color:#2AA9CC;text-decoration:none}
+a:hover{color:#1E86A5}
+input:focus,textarea:focus,select:focus{outline:2px solid #2AA9CC;outline-offset:0}
+</style>
+</helmet>
+
+<header style="position:sticky;top:0;z-index:50;background:rgba(253,254,254,0.94);backdrop-filter:blur(8px);border-bottom:1px solid #E2ECEE" data-screen-label="Header">
+  <div style="max-width:1160px;margin:0 auto;padding:0 32px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <div onClick="{{ goHome }}" style="display:flex;align-items:center;gap:12px;cursor:pointer">
+      <img src="assets/logo.png" alt="Highspot Company logo" style="height:48px;width:auto;display:block">
+      <div style="display:flex;flex-direction:column;line-height:1">
+        <span style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:19px;letter-spacing:0.02em;color:#2E3E3D">HIGHSPOT</span>
+        <span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:0.42em;color:#2AA9CC">COMPANY</span>
+      </div>
+    </div>
+    <nav style="display:flex;align-items:center;gap:28px">
+      <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;padding:6px 2px;color:{{ homeNavColor }}">Home</button>
+      <button onClick="{{ goServices }}" style="background:none;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;padding:6px 2px;color:{{ servicesNavColor }}">Services</button>
+      <button onClick="{{ goAbout }}" style="background:none;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;padding:6px 2px;color:{{ aboutNavColor }}">About</button>
+      <button onClick="{{ goContact }}" style="background:none;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;padding:6px 2px;color:{{ contactNavColor }}">Contact</button>
+      <a href="https://wa.me/254722481199" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#2AA9CC;color:#FFFFFF;font-weight:700;font-size:14px;padding:11px 20px;border-radius:8px" style-hover="background:#1E86A5;color:#FFFFFF">WhatsApp Us</a>
+    </nav>
+  </div>
+</header>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<main data-screen-label="Home">
+  <section style="background:linear-gradient(180deg,#F2FAFC 0%,#FDFEFE 100%);border-bottom:1px solid #E2ECEE">
+    <div style="max-width:1160px;margin:0 auto;padding:88px 32px 96px;display:grid;grid-template-columns:1.15fr 0.85fr;gap:72px;align-items:center">
+      <div style="display:flex;flex-direction:column;gap:26px">
+        <sc-if value="{{ showSwahili }}" hint-placeholder-val="{{ true }}">
+          <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:0.28em;color:#2AA9CC;text-transform:uppercase">Karibu Highspot</span>
+        </sc-if>
+        <h1 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:52px;line-height:1.12;letter-spacing:-0.01em;color:#2E3E3D;text-wrap:pretty">Technology that takes your business to the <span style="color:#2AA9CC">high spot</span>.</h1>
+        <p style="margin:0;font-size:18px;line-height:1.65;color:#5A6B6E;max-width:52ch;text-wrap:pretty">Highspot Company is a Nairobi-based technology studio. We design and build websites, mobile apps and brands for small businesses and startups across Kenya — and keep them running with reliable IT support.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a href="https://wa.me/254722481199" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#2AA9CC;color:#FFFFFF;font-weight:700;font-size:16px;padding:15px 28px;border-radius:8px" style-hover="background:#1E86A5;color:#FFFFFF">Chat on WhatsApp</a>
+          <a href="tel:+254720703098" style="display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;color:#2E3E3D;border:1.5px solid #C6DCE2;font-weight:700;font-size:16px;padding:15px 28px;border-radius:8px" style-hover="border-color:#2AA9CC;color:#2AA9CC">Call +254 720 703 098</a>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:center">
+        <div style="background:#FFFFFF;border:1px solid #E2ECEE;border-radius:24px;padding:40px 52px;box-shadow:0 24px 60px rgba(42,169,204,0.14)">
+          <img src="assets/logo.png" alt="Highspot Company" style="width:250px;height:auto;display:block">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1160px;margin:0 auto;padding:88px 32px 40px">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.28em;color:#2AA9CC;text-transform:uppercase">What we do</span>
+        <h2 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:34px;color:#2E3E3D">One studio for all your tech needs</h2>
+      </div>
+      <button onClick="{{ goServices }}" style="background:none;border:none;cursor:pointer;font-size:15px;font-weight:700;color:#2AA9CC;padding:6px 0" style-hover="color:#1E86A5">All services →</button>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+      <sc-for list="{{ services }}" as="svc" hint-placeholder-count="4">
+        <div onClick="{{ goServices }}" style="background:#FFFFFF;border:1px solid #E2ECEE;border-radius:14px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;cursor:pointer;transition:box-shadow .2s,border-color .2s" style-hover="border-color:#2AA9CC;box-shadow:0 12px 32px rgba(42,169,204,0.12)">
+          <div style="width:46px;height:46px;border-radius:12px;border:2px solid #2AA9CC;background:repeating-linear-gradient(135deg,#E6F5FA 0 6px,#FFFFFF 6px 12px);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:800;font-size:17px;color:#2AA9CC">{{ svc.glyph }}</div>
+          <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;color:#2E3E3D">{{ svc.title }}</h3>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:#5A6B6E">{{ svc.blurb }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width:1160px;margin:0 auto;padding:56px 32px 88px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <div style="border-top:3px solid #2AA9CC;padding:24px 8px 0;display:flex;flex-direction:column;gap:10px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;color:#2E3E3D">Designed for growing businesses</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.65;color:#5A6B6E">Practical solutions priced and scoped for Kenyan SMEs and startups — no bloat, no jargon.</p>
+      </div>
+      <div style="border-top:3px solid #2AA9CC;padding:24px 8px 0;display:flex;flex-direction:column;gap:10px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;color:#2E3E3D">Design and code under one roof</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.65;color:#5A6B6E">From your logo to your live app, one team carries the brand through every screen and page.</p>
+      </div>
+      <div style="border-top:3px solid #2AA9CC;padding:24px 8px 0;display:flex;flex-direction:column;gap:10px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;color:#2E3E3D">Support that answers</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.65;color:#5A6B6E">Direct line to the people who built your product — on call, WhatsApp or email.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#2E3E3D">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 32px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <sc-if value="{{ showSwahili }}" hint-placeholder-val="{{ true }}">
+          <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.28em;color:#7FC9DE;text-transform:uppercase">Uko tayari kuanza?</span>
+        </sc-if>
+        <h2 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:32px;color:#FFFFFF">Ready to start your project?</h2>
+        <p style="margin:0;font-size:16px;color:#B8C7CA">Tell us what you need — we reply the same day.</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="https://wa.me/254722481199" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;background:#2AA9CC;color:#FFFFFF;font-weight:700;font-size:16px;padding:15px 28px;border-radius:8px" style-hover="background:#7FC9DE;color:#2E3E3D">Chat on WhatsApp</a>
+        <button onClick="{{ goContact }}" style="display:inline-flex;align-items:center;background:none;border:1.5px solid #5A6B6E;color:#FFFFFF;font-weight:700;font-size:16px;padding:15px 28px;border-radius:8px;cursor:pointer;font-family:'Public Sans',sans-serif" style-hover="border-color:#2AA9CC;color:#7FC9DE">Contact form</button>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isServices }}" hint-placeholder-val="{{ false }}">
+<main data-screen-label="Services">
+  <section style="background:linear-gradient(180deg,#F2FAFC 0%,#FDFEFE 100%);border-bottom:1px solid #E2ECEE">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 32px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.28em;color:#2AA9CC;text-transform:uppercase">Services</span>
+      <h1 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:44px;color:#2E3E3D">Everything tech, done properly.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#5A6B6E;max-width:60ch;text-wrap:pretty">Four core services, one accountable team. Every engagement starts with a free consultation on WhatsApp or a call.</p>
+    </div>
+  </section>
+  <section style="max-width:1160px;margin:0 auto;padding:64px 32px;display:flex;flex-direction:column;gap:24px">
+    <sc-for list="{{ services }}" as="svc" hint-placeholder-count="4">
+      <div style="display:grid;grid-template-columns:280px 1fr;gap:40px;background:#FFFFFF;border:1px solid #E2ECEE;border-radius:16px;padding:36px 40px">
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div style="width:52px;height:52px;border-radius:13px;border:2px solid #2AA9CC;background:repeating-linear-gradient(135deg,#E6F5FA 0 6px,#FFFFFF 6px 12px);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:800;font-size:19px;color:#2AA9CC">{{ svc.glyph }}</div>
+          <h2 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;color:#2E3E3D">{{ svc.title }}</h2>
+          <p style="margin:0;font-size:15px;line-height:1.65;color:#5A6B6E">{{ svc.detail }}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;justify-content:center">
+          <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;letter-spacing:0.22em;color:#8AA0A4;text-transform:uppercase">What you get</span>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px 24px">
+            <sc-for list="{{ svc.items }}" as="it" hint-placeholder-count="4">
+              <div style="display:flex;align-items:baseline;gap:10px;font-size:14.5px;color:#2E3E3D"><span style="width:7px;height:7px;border-radius:2px;background:#2AA9CC;flex:none;transform:rotate(45deg)"></span>{{ it }}</div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </section>
+  <section style="max-width:1160px;margin:0 auto;padding:16px 32px 88px">
+    <div style="background:#F2FAFC;border-radius:16px;padding:44px 40px">
+      <h2 style="margin:0 0 32px;font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;color:#2E3E3D">How we work</h2>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px">
+        <sc-for list="{{ processSteps }}" as="step" hint-placeholder-count="4">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <span style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:30px;color:#2AA9CC">{{ step.num }}</span>
+            <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#2E3E3D">{{ step.title }}</h3>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:#5A6B6E">{{ step.blurb }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isAbout }}" hint-placeholder-val="{{ false }}">
+<main data-screen-label="About">
+  <section style="background:linear-gradient(180deg,#F2FAFC 0%,#FDFEFE 100%);border-bottom:1px solid #E2ECEE">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 32px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.28em;color:#2AA9CC;text-transform:uppercase">About us</span>
+      <h1 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:44px;color:#2E3E3D">A small studio with high standards.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#5A6B6E;max-width:62ch;text-wrap:pretty">Highspot Company was founded in Nairobi on a simple idea: growing Kenyan businesses deserve the same quality of design and technology as the big brands — at a scale and price that fits.</p>
+    </div>
+  </section>
+  <section style="max-width:1160px;margin:0 auto;padding:72px 32px;display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start">
+    <div style="background:#FFFFFF;border:1px solid #E2ECEE;border-radius:16px;overflow:hidden">
+      <div style="width:100%;height:320px">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="rashid-photo" shape="rect" placeholder="Drop Rashid's photo" hint-size="100%,320px"></x-import>
+      </div>
+      <div style="padding:24px;display:flex;flex-direction:column;gap:6px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:19px;color:#2E3E3D">Rashid Mohammed</h3>
+        <span style="font-size:14px;font-weight:600;color:#2AA9CC">Director · Sn. Graphic &amp; Web Designer</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:10px;font-size:14px;color:#5A6B6E">
+          <a href="tel:+254720703098" style="color:#5A6B6E" style-hover="color:#2AA9CC">Tel: +254 720 703 098</a>
+          <a href="tel:+254722481199" style="color:#5A6B6E" style-hover="color:#2AA9CC">Mobile: +254 722 481 199</a>
+          <a href="mailto:highspotcompany@gmail.com" style="color:#5A6B6E" style-hover="color:#2AA9CC">highspotcompany@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:36px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <h2 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;color:#2E3E3D">Our story</h2>
+        <p style="margin:0;font-size:16px;line-height:1.7;color:#5A6B6E;text-wrap:pretty">Led by Rashid Mohammed, a senior graphic and web designer, Highspot brings design craft and engineering discipline together. We've helped shops, startups and professionals put their best face online — from a first logo to a full mobile app.</p>
+        <p style="margin:0;font-size:16px;line-height:1.7;color:#5A6B6E;text-wrap:pretty">We stay small on purpose. You talk directly to the person doing the work, decisions happen fast, and nothing gets lost between departments.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <sc-for list="{{ values }}" as="val" hint-placeholder-count="4">
+          <div style="background:#F2FAFC;border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;gap:8px">
+            <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#2E3E3D">{{ val.title }}</h3>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:#5A6B6E">{{ val.blurb }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<sc-if value="{{ isContact }}" hint-placeholder-val="{{ false }}">
+<main data-screen-label="Contact">
+  <section style="background:linear-gradient(180deg,#F2FAFC 0%,#FDFEFE 100%);border-bottom:1px solid #E2ECEE">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 32px;display:flex;flex-direction:column;gap:16px">
+      <sc-if value="{{ showSwahili }}" hint-placeholder-val="{{ true }}">
+        <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.28em;color:#2AA9CC;text-transform:uppercase">Tuko hapa kukusaidia</span>
+      </sc-if>
+      <h1 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:44px;color:#2E3E3D">Let's talk.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#5A6B6E;max-width:56ch">Fill the form and it opens straight in WhatsApp — or reach us directly below.</p>
+    </div>
+  </section>
+  <section style="max-width:1160px;margin:0 auto;padding:64px 32px 88px;display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:start">
+    <div style="background:#FFFFFF;border:1px solid #E2ECEE;border-radius:16px;padding:36px 40px;display:flex;flex-direction:column;gap:20px">
+      <h2 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;color:#2E3E3D">Request a quote</h2>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="hs-name" style="font-size:13.5px;font-weight:600;color:#2E3E3D">Your name</label>
+        <input id="hs-name" type="text" placeholder="e.g. Amina Otieno" style="border:1.5px solid #C6DCE2;border-radius:8px;padding:13px 14px;font-size:15px;font-family:'Public Sans',sans-serif;color:#2E3E3D;background:#FFFFFF">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="hs-service" style="font-size:13.5px;font-weight:600;color:#2E3E3D">What do you need?</label>
+        <select id="hs-service" style="border:1.5px solid #C6DCE2;border-radius:8px;padding:13px 14px;font-size:15px;font-family:'Public Sans',sans-serif;color:#2E3E3D;background:#FFFFFF">
+          <option>Website design &amp; development</option>
+          <option>Mobile app development</option>
+          <option>Logo / branding / flyers</option>
+          <option>IT support &amp; consulting</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="hs-msg" style="font-size:13.5px;font-weight:600;color:#2E3E3D">Tell us about your project</label>
+        <textarea id="hs-msg" rows="5" placeholder="A few sentences is enough…" style="border:1.5px solid #C6DCE2;border-radius:8px;padding:13px 14px;font-size:15px;font-family:'Public Sans',sans-serif;color:#2E3E3D;background:#FFFFFF;resize:vertical"></textarea>
+      </div>
+      <button onClick="{{ sendWhatsApp }}" style="background:#2AA9CC;color:#FFFFFF;border:none;cursor:pointer;font-family:'Public Sans',sans-serif;font-weight:700;font-size:16px;padding:15px 28px;border-radius:8px;align-self:flex-start" style-hover="background:#1E86A5">Send via WhatsApp</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div style="background:#2E3E3D;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column;gap:18px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:18px;color:#FFFFFF">Reach us directly</h3>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:15px">
+          <a href="tel:+254720703098" style="color:#B8C7CA" style-hover="color:#7FC9DE"><span style="color:#7FC9DE;font-weight:700">Tel</span> · +254 720 703 098</a>
+          <a href="tel:+254722481199" style="color:#B8C7CA" style-hover="color:#7FC9DE"><span style="color:#7FC9DE;font-weight:700">Mobile</span> · +254 722 481 199</a>
+          <a href="mailto:highspotcompany@gmail.com" style="color:#B8C7CA" style-hover="color:#7FC9DE"><span style="color:#7FC9DE;font-weight:700">Email</span> · highspotcompany@gmail.com</a>
+          <a href="https://www.highspotcompany.com" target="_blank" rel="noopener" style="color:#B8C7CA" style-hover="color:#7FC9DE"><span style="color:#7FC9DE;font-weight:700">Web</span> · www.highspotcompany.com</a>
+        </div>
+      </div>
+      <div style="background:#F2FAFC;border-radius:16px;padding:28px 34px;display:flex;flex-direction:column;gap:8px">
+        <h3 style="margin:0;font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#2E3E3D">Working hours</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.7;color:#5A6B6E">Monday – Friday · 8:00 – 18:00 EAT<br>Saturday · 9:00 – 14:00 EAT<br>WhatsApp answered daily.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</sc-if>
+
+<footer style="background:#243230" data-screen-label="Footer">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;flex-direction:column;line-height:1">
+        <span style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:20px;color:#FFFFFF">HIGHSPOT</span>
+        <span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:0.42em;color:#2AA9CC;margin-top:4px">COMPANY</span>
+      </div>
+      <p style="margin:0;font-size:14px;line-height:1.65;color:#8AA0A4;max-width:38ch">Web design, app development, branding and IT support for growing businesses in Kenya.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;color:#5A6B6E;text-transform:uppercase">Explore</span>
+      <button onClick="{{ goHome }}" style="background:none;border:none;cursor:pointer;text-align:left;padding:0;font-family:'Public Sans',sans-serif;font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">Home</button>
+      <button onClick="{{ goServices }}" style="background:none;border:none;cursor:pointer;text-align:left;padding:0;font-family:'Public Sans',sans-serif;font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">Services</button>
+      <button onClick="{{ goAbout }}" style="background:none;border:none;cursor:pointer;text-align:left;padding:0;font-family:'Public Sans',sans-serif;font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">About</button>
+      <button onClick="{{ goContact }}" style="background:none;border:none;cursor:pointer;text-align:left;padding:0;font-family:'Public Sans',sans-serif;font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">Contact</button>
+      <a href="Brand Guidelines.dc.html" style="font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">Brand guidelines</a>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:0.22em;color:#5A6B6E;text-transform:uppercase">Contact</span>
+      <a href="tel:+254720703098" style="font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">+254 720 703 098</a>
+      <a href="tel:+254722481199" style="font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">+254 722 481 199</a>
+      <a href="mailto:highspotcompany@gmail.com" style="font-size:14.5px;color:#B8C7CA" style-hover="color:#7FC9DE">highspotcompany@gmail.com</a>
+      <span style="font-size:14.5px;color:#8AA0A4">Nairobi, Kenya</span>
+    </div>
+  </div>
+  <div style="border-top:1px solid #33443F">
+    <div style="max-width:1160px;margin:0 auto;padding:18px 32px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <span style="font-size:13px;color:#5A6B6E">© 2026 Highspot Company. All rights reserved.</span>
+      <span style="font-size:13px;color:#5A6B6E">Teknolojia bora, biashara bora.</span>
+    </div>
+  </div>
+</footer>
+
+<sc-if value="{{ floatingWhatsapp }}" hint-placeholder-val="{{ true }}">
+  <a href="https://wa.me/254722481199" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="position:fixed;bottom:26px;right:26px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,0.22);color:#FFFFFF;font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;letter-spacing:0.02em" style-hover="background:#1EBE5B;color:#FFFFFF">WA</a>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;floatingWhatsapp&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Behavior&quot;}, &quot;showSwahili&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Copy&quot;}}">
+class Component extends DCLogic {
+  state = { page: 'home' };
+  nav(page) {
+    this.setState({ page });
+    window.scrollTo(0, 0);
+  }
+  renderVals() {
+    const p = this.state.page;
+    const active = '#2AA9CC', idle = '#2E3E3D';
+    const services = [
+      { glyph: 'W', title: 'Web Design & Development', blurb: 'Fast, modern websites that look sharp on every phone and laptop.', detail: 'From a one-page business site to a full e-commerce store — designed, built and launched with your brand at the centre.', items: ['Business & portfolio websites', 'E-commerce stores', 'Landing pages', 'Hosting & domain setup', 'SEO basics', 'Content updates'] },
+      { glyph: 'A', title: 'App Development', blurb: 'Android and cross-platform apps built for real users in Kenya.', detail: 'We design and develop mobile apps that work well on the phones your customers actually own — including low-bandwidth conditions.', items: ['Android apps', 'Cross-platform apps', 'UI/UX design', 'Play Store publishing', 'M-Pesa integration', 'Maintenance plans'] },
+      { glyph: 'G', title: 'Graphic & Brand Design', blurb: 'Logos, flyers, posters and full brand identities that get noticed.', detail: 'Led by a senior graphic designer, we craft identities and print materials that make small businesses look established.', items: ['Logo design', 'Brand guidelines', 'Flyers & posters', 'Business cards', 'Social media graphics', 'Company profiles'] },
+      { glyph: 'IT', title: 'IT Support & Consulting', blurb: 'Reliable tech support and honest advice, on call when you need it.', detail: 'Keep your business running: device setup, email and cloud tools, troubleshooting and practical technology advice.', items: ['Device & network setup', 'Email & Google Workspace', 'Troubleshooting', 'Data backup', 'Software advice', 'Staff training'] },
+    ];
+    return {
+      isHome: p === 'home', isServices: p === 'services', isAbout: p === 'about', isContact: p === 'contact',
+      homeNavColor: p === 'home' ? active : idle,
+      servicesNavColor: p === 'services' ? active : idle,
+      aboutNavColor: p === 'about' ? active : idle,
+      contactNavColor: p === 'contact' ? active : idle,
+      goHome: () => this.nav('home'),
+      goServices: () => this.nav('services'),
+      goAbout: () => this.nav('about'),
+      goContact: () => this.nav('contact'),
+      services,
+      processSteps: [
+        { num: '01', title: 'Talk', blurb: 'Free consultation on WhatsApp or a call — we listen and scope the work.' },
+        { num: '02', title: 'Design', blurb: 'You review real designs early and we refine until it feels right.' },
+        { num: '03', title: 'Build', blurb: 'We develop, test on real devices, and keep you updated throughout.' },
+        { num: '04', title: 'Launch & support', blurb: 'We go live together and stay available for updates and support.' },
+      ],
+      values: [
+        { title: 'Craft', blurb: 'Every pixel and every line of code gets a designer\u2019s attention.' },
+        { title: 'Honesty', blurb: 'Clear quotes, realistic timelines, no hidden costs.' },
+        { title: 'Speed', blurb: 'Small team, direct communication, fast turnarounds.' },
+        { title: 'Partnership', blurb: 'We stick around after launch — your success is our portfolio.' },
+      ],
+      showSwahili: this.props.showSwahili ?? true,
+      floatingWhatsapp: this.props.floatingWhatsapp ?? true,
+      sendWhatsApp: () => {
+        const g = id => (document.getElementById(id) || {}).value || '';
+        const text = `Hello Highspot! My name is ${g('hs-name') || '…'}. I need: ${g('hs-service')}. ${g('hs-msg')}`;
+        window.open('https://wa.me/254722481199?text=' + encodeURIComponent(text), '_blank');
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
